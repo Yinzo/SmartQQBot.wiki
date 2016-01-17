@@ -1,1 +1,1 @@
-Welcome to the SmartQQBot wiki!
+目录在右侧->
