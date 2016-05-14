@@ -1,1 +1,1 @@
-WIKI已停止更新，文档请参考README中的链接
+Wiki已停止更新，文档请参考README中的链接
